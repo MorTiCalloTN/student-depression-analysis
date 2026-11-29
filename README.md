@@ -10,7 +10,7 @@ Find out which background and lifestyle factors go together with depression amon
 2. How well can depression be predicted without the self-reported health condition, and what changes when it is added?
 3. Do depression rates differ between home divisions and family backgrounds once the other factors are taken into account?
 
-All results are **associations in one survey**, not causes and not diagnoses. The dataset may be synthetic (the Kaggle page tags it so), so the results show a method and do not describe real students.
+All results are **associations in one survey**, not causes and not diagnoses. The data come from one self-reported online survey, so they do not describe all students.
 
 ## Data
 
@@ -18,7 +18,7 @@ All results are **associations in one survey**, not causes and not diagnoses. Th
 | --- | --- |
 | `data/raw/Student_Depression_Dataset.csv` | 4,464 students, 13 columns: gender, age, family background, relationship and marital status, living style, semester, CGPA, friend circle, self-reported health condition, monthly cost outside study, home division, depression (yes/no). Never edited by hand. |
 
-Source: https://www.kaggle.com/datasets/hopesb/student-depression-dataset *(check that the file matches this page; add the licence and the download date here)*
+Source: Student Depression Detection Dataset, Mendeley Data, version 2, DOI 10.17632/xn9cb5zpgg.2 (https://data.mendeley.com/datasets/xn9cb5zpgg/2). Survey collected with Google Forms. Licence: as stated on the dataset page. Accessed: November 2026.
 
 ## How to open the notebook
 
@@ -44,6 +44,10 @@ jupyter nbconvert --to notebook --execute --inplace notebooks/student_depression
 | Exercises 7-8 | linear models for CGPA, predictability by subset |
 | Exercises 9-11 | logistic regression for depression (without and with the health condition), predictability by subset |
 | Conclusions and limitations | answers to the three questions, what the results cannot say |
+
+## Report and presentation
+
+The project report is in `report/` and the slides are in `presentation/`.
 
 ## Folder layout
 
